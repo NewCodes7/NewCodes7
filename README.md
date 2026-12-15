@@ -7,8 +7,34 @@
 
 ### 해커톤
 
-- **까치발** — 서울관광 데이터 큐레이터 · [2026 서울관광 프롬프톤](https://prompt2026.sto.or.kr/) **우수상**, 상금 300만 원 (서울관광재단, [9생활관](https://github.com/9saenghwalgwan) 2인 팀, 2026.12) · [GitHub](https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan)
-- **중국어 버스 길찾기** — 중국인 관광객용 제주 버스 길찾기 · [2026 제주 환경 해커톤](https://www.snu.ac.kr/snunow/events?bbsidx=177566&md=v) **최우수상**, 상금 70만 원 (서울대 빅데이터혁신융합대학사업단, [9생활관](https://github.com/9saenghwalgwan) 2인 팀, 2026.11) · [GitHub](https://github.com/9saenghwalgwan/jeju-greenbus)
+2인 팀 [9생활관](https://github.com/9saenghwalgwan)으로 받은 상입니다.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./assets/kkachibal-award.jpg"><img src="./assets/kkachibal-award.jpg" width="100%" alt="2026 서울관광 프롬프톤 우수상 3,000,000원 보드와 두 팀원의 참가자 명찰, 엄지를 든 두 손"></a>
+      <br><br>
+      <b>🏆 우수상 · 상금 300만 원</b><br>
+      <a href="https://prompt2026.sto.or.kr/">2026 서울관광 프롬프톤</a><br>
+      <sub>2026.12.11–12 · 서울관광재단</sub>
+      <br><br>
+      <b>까치발</b> · <a href="https://github.com/9saenghwalgwan/seoul-tourism-prompt-thon-9saenghwalgwan">GitHub</a><br>
+      관광 정보를 공식 출처와 대조해 고칠 것을 근거와 함께 골라 주는 서울관광 데이터 큐레이터<br>
+      <sub>맡은 일: 문제 정의 · 검수 엔진(함께) · 검토함 · MCP 서버 · 배포 · 발표 덱</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./assets/greenbus-award.jpg"><img src="./assets/greenbus-award.jpg" width="100%" alt="2026 제주 환경 해커톤 최우수상 상장 보드. 재단법인 지구와사람 이사장상"></a>
+      <br><br>
+      <b>🏆 최우수상 · 상금 70만 원</b><br>
+      <a href="https://www.snu.ac.kr/snunow/events?bbsidx=177566&amp;md=v">2026 제주 환경 해커톤</a><br>
+      <sub>2026.11.03–04 · 서울대 빅데이터혁신융합대학사업단</sub>
+      <br><br>
+      <b>제주 그린버스 (济州绿巴)</b> · <a href="https://github.com/9saenghwalgwan/jeju-greenbus">GitHub</a><br>
+      중국인 관광객이 렌터카·택시 대신 버스로 제주를 여행하도록 돕는 중국어 길찾기<br>
+      <sub>맡은 일: 서버 · 경로 탐색 · LLM 챗봇 · 위챗 연동 · 배포</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
